@@ -150,7 +150,7 @@ contactForm.addEventListener('submit', (e) => {
     `Layanan : ${layananMap[layanan] || layanan}\n\n` +
     `Pesan:\n${message}`;
 
-  const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(waMessage)}`;
+  const waUrl = `https://wa.me/6281249040161?text=${encodeURIComponent(waMessage)}`;
 
   // Tampilkan pesan sukses
   formStatus.textContent = '✅ Mengarahkan ke WhatsApp...';
