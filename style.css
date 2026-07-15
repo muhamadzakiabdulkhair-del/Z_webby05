@@ -758,6 +758,23 @@ p  { color: var(--text-200); }
 .pricing-features li.included i { color: var(--success); font-size: 1rem; }
 .pricing-features li.excluded i { color: var(--danger); font-size: 1rem; }
 
+/* Domain & hosting add-on note (Basic/Standard packages) */
+.plan-addon {
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-300);
+  background: var(--neon-dim);
+  border: 1px dashed var(--neon);
+  border-radius: var(--radius-sm);
+  padding: .55rem .75rem;
+  margin: 0 0 1.25rem;
+  line-height: 1.5;
+}
+.plan-addon strong {
+  color: var(--neon);
+  font-weight: 700;
+}
+
 /* ========== TESTIMONIALS ========== */
 .testimonials { background: var(--bg-800); }
 
